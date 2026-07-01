@@ -1,5 +1,7 @@
 ## Hi there 👋
-
+---
+I am a french engineering student studying computer science.  
+I'm currently workin on a custom fuzz pedal for guitar based on the legendary fuzz face design.
 <!--
 **TitSo17/TitSo17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
