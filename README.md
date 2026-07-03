@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there 👋 I am Titouan
 ---
 I am a french engineering student studying computer science.  
 I'm currently workin on a custom fuzz pedal for guitar based on the legendary fuzz face design.
